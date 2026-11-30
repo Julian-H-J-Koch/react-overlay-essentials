@@ -88,7 +88,8 @@ export function Dropdown({selections, value, onChange, maxMenuHeight, menuPlacem
                         color: isDarkMode? 'white' : 'black',
                         ...(width ? { width } : {})
                     }),
-                    control: () => ({
+                    control: (provided) => ({
+                        ...provided,
                         display: 'flex',
                         ...(width ? { width } : {})
                     }),
@@ -118,6 +119,18 @@ export function Dropdown({selections, value, onChange, maxMenuHeight, menuPlacem
                         color: state.isFocused ? 'white' : state.isSelected ? 'var(--FastSchwarz, black)' :
                             isDarkMode? (cardColorVariant ? 'white' : 'white') : cardColorVariant ? 'black' : 'var(--FastSchwarz, black)',
                         cursor: 'pointer',
+                    }),
+                    input: (provided) => ({
+                        ...provided,
+                        color: isDarkMode ? "white" : "black",
+                    }),
+                    singleValue: (provided) => ({
+                        ...provided,
+                        color: isDarkMode ? "white" : "black",
+                    }),
+                    placeholder: (provided) => ({
+                        ...provided,
+                        color: isDarkMode ? "#cccccc" : "#666666",
                     }),
                 }}
                 {...rest}
