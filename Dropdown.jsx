@@ -91,6 +91,8 @@ export function Dropdown({selections, value, onChange, maxMenuHeight, menuPlacem
                     control: (provided) => ({
                         ...provided,
                         display: 'flex',
+                        backgroundColor: isDarkMode? (cardColorVariant ? 'var(--FastSchwarz, black)' : 'black') : cardColorVariant ? 'var(--FastWeiß, white)' : 'white',
+                        color: isDarkMode? 'white' : 'black',
                         ...(width ? { width } : {})
                     }),
                     menu: (provided) => ({
