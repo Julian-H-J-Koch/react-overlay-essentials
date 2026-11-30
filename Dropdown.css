@@ -25,7 +25,3 @@
     .dropdown__multi-value__remove {
         color:  var(--FastSchwarz, black);
     }
-
-.overlay-essentials-custom-select .dropdown__single-value {
-    color: var(--FastSchwarz, black);
-}
